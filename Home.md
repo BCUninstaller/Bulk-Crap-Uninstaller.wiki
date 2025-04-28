@@ -1,4 +1,4 @@
-You can read the latest version of the manual online [https://htmlpreview.github.io/?https://github.com/Klocman/Bulk-Crap-Uninstaller/blob/master/doc/BCU_manual.html here].
+You can read the latest version of the manual online [here](https://htmlpreview.github.io/?https://github.com/Klocman/Bulk-Crap-Uninstaller/blob/master/doc/BCU_manual.html).
 
 All BCUninstaller releases include a help file in .html format by default, you can refer to it when offline.
 
